@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>互动中心 · 数智科技</title>
+<meta name="description" content="数智科技互动中心：企业数字体检、数字化方案配置器、数据流转沙盘、在线预约咨询与数字化知识小测。">
+<link rel="stylesheet" href="css/style.css?v=20261216c">
+</head>
+<body class="subpage page-interaction">
+
+<!-- ★ 滚动渐变背景 -->
+<div class="sky-fixed" id="sky"></div>
+<!-- ★ 色块插画场景（矢量色块 + 三层视差） -->
+<div class="art-scene" id="artScene" aria-hidden="true">
+  <div class="art-layer art-back" id="artBack">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="gBlue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d2a4d"/><stop offset="1" stop-color="#5a1e6b"/></linearGradient>
+        <linearGradient id="gViolet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2a1145"/><stop offset="1" stop-color="#7a2a8f"/></linearGradient>
+        <linearGradient id="gRose" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4a0f38"/><stop offset="1" stop-color="#b02a7a"/></linearGradient>
+        <linearGradient id="gMint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#082338"/><stop offset="1" stop-color="#0a6d88"/></linearGradient>
+        <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#141a45"/><stop offset="1" stop-color="#5a2fa0"/></linearGradient>
+      </defs>
+      <polygon points="-60,-40 660,-40 470,380 -60,530" fill="url(#gBlue)" opacity=".62"/>
+      <polygon points="660,-40 1500,-40 1500,270 980,430 470,380" fill="url(#gViolet)" opacity=".5"/>
+      <polygon points="-60,530 470,380 830,620 430,960 -60,960" fill="url(#gMint)" opacity=".44"/>
+      <polygon points="980,430 1500,270 1500,960 830,960" fill="url(#gRose)" opacity=".4"/>
+      <polygon points="470,380 980,430 830,620" fill="url(#gGold)" opacity=".3"/>
+      <polygon points="1020,-60 1180,-60 620,960 470,960" fill="#ffffff" opacity=".17"/>
+      <polygon points="1260,-60 1340,-60 820,960 740,960" fill="#a8c8ff" opacity=".13"/>
+      <polygon points="-60,760 430,960 -60,960" fill="url(#gBlue)" opacity=".28"/>
+    </svg>
+  </div>
+  <div class="art-layer art-mid" id="artMid">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="gCity" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7a8fc8" stop-opacity=".42"/><stop offset="1" stop-color="#7a8fc8" stop-opacity="0"/></linearGradient>
+      </defs>
+      <g fill="url(#gCity)">
+        <rect x="34" y="500" width="88" height="400"/><rect x="136" y="424" width="64" height="476"/>
+        <rect x="214" y="548" width="104" height="352"/><rect x="332" y="466" width="72" height="434"/>
+        <rect x="418" y="590" width="116" height="310"/><rect x="548" y="510" width="70" height="390"/>
+        <rect x="632" y="442" width="96" height="458"/><rect x="744" y="566" width="78" height="334"/>
+        <rect x="836" y="486" width="116" height="414"/><rect x="966" y="540" width="68" height="360"/>
+        <rect x="1048" y="456" width="94" height="444"/><rect x="1158" y="530" width="76" height="370"/>
+        <rect x="1250" y="480" width="132" height="420"/>
+      </g>
+      <g fill="none" stroke="#ffffff" stroke-width="1.5" opacity=".5">
+        <path d="M78 500 V900 M168 424 V900 M266 548 V900 M368 466 V900 M476 590 V900 M584 510 V900 M680 442 V900 M784 566 V900 M894 486 V900 M1000 540 V900 M1096 456 V900 M1196 530 V900 M1316 480 V900"/>
+        <path d="M0 640 H1440 M0 760 H1440"/>
+      </g>
+      <polygon points="800,120 980,80 1060,260 880,320" fill="#4a7fc1" opacity=".2"/>
+      <polygon points="180,180 320,140 380,300 240,340" fill="#ffffff" opacity=".18"/>
+    </svg>
+  </div>
+  <div class="art-layer art-front" id="artFront">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <g fill="none" stroke="#ffffff" stroke-width="2" opacity=".6">
+        <circle cx="1204" cy="182" r="74"/><circle cx="1204" cy="182" r="112" stroke-dasharray="5 12"/>
+        <path d="M1110 182 H1298 M1204 88 V276"/>
+        <path d="M120 692 H300 M210 602 V782"/>
+        <path d="M640 96 L690 146 M690 96 L640 146"/>
+      </g>
+      <polygon points="180,110 248,110 214,174" fill="#4a7fc1" opacity=".55"/>
+      <polygon points="1340,660 1392,660 1366,706" fill="#a8c8e8" opacity=".55"/>
+      <rect x="1070" y="620" width="130" height="8" rx="4" transform="rotate(-24 1070 620)" fill="#2f9bde" opacity=".55"/>
+      <rect x="250" y="300" width="86" height="6" rx="3" transform="rotate(18 250 300)" fill="#6a7fc0" opacity=".55"/>
+      <g fill="#ffffff" opacity=".72">
+        <circle cx="420" cy="180" r="3"/><circle cx="452" cy="196" r="2"/><circle cx="388" cy="210" r="2"/>
+        <circle cx="960" cy="700" r="3"/><circle cx="992" cy="684" r="2"/><circle cx="928" cy="726" r="2"/>
+      </g>
+    </svg>
+  </div>
+</div>
+<div class="geo-layer" id="geoLayer">
+  <div class="geo-blob b1"></div><div class="geo-blob b2"></div><div class="geo-blob b3"></div><div class="geo-blob b4"></div><div class="geo-blob b5"></div><div class="geo-blob b6"></div>
+</div>
+<div class="grid-bg" id="gridBg"></div>
+<div id="starsLayer"></div>
+<div class="neon-motes" id="neonMotes" aria-hidden="true"></div>
+<div class="meteor-layer" id="meteorLayer" aria-hidden="true"></div>
+<div class="float-layer" id="floatLayer"></div>
+<div class="focus-vignette" id="focusVignette"></div>
+<div class="hud-frame" id="hudFrame" aria-hidden="true">
+  <i class="hud-c hc-tl"></i><i class="hud-c hc-tr"></i><i class="hud-c hc-bl"></i><i class="hud-c hc-br"></i>
+  <span class="hud-rail">数智科技 · DIGITAL INNOVATION</span><span class="hud-stamp">数智科技 · 数字创新门户</span>
+</div>
+<div class="depth-veil" id="depthVeil"></div>
+<div class="ticker" id="ticker"><b>LIVE FEED</b><div class="ticker-track" id="tickerTrack"></div></div>
+<div class="progress" id="progress"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<nav class="nav">
+  <a class="logo" href="index.html">数智科技<small>数字创新门户 · 数字企业信息化</small></a>
+  <ul id="navList">
+    <li><a href="index.html">首页</a></li>
+    <li><a href="about.html">关于我们</a></li>
+    <li><a href="trends.html">行业趋势</a></li>
+    <li><a href="solutions.html">解决方案</a></li>
+    <li><a href="innovation.html">创新实力</a></li>
+    <li><a href="interaction.html" class="active">互动中心</a></li>
+    <li><a href="media.html">影音中心</a></li>
+  </ul>
+  <button class="music-mini" id="musicMini" onclick="toggleMusic()">♫ 播放</button>
+  <button class="hamburger" onclick="document.getElementById('navList').classList.toggle('open')">☰</button>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="crumb-bar"><a href="index.html">首页</a><i>/</i><span>互动中心</span></div>
+    <div class="ph-tag">INTERACTION</div>
+    <h1>互动中心</h1>
+    <p class="ph-lead">做一次数字化体检，配一套转型方案，也留下你的真实需求。</p>
+    <span class="ph-en">Digital Lab & Consultation</span>
+  </div>
+</section>
+
+<!-- 数字化互动站 -->
+<section id="lab">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">壹 · DIGITAL LAB</div>
+      <h2>数字化互动站</h2>
+      <p>亲手体验企业数字化 · 做一次体检、配一套方案、看数据如何流转</p>
+      <span class="en">Digital Experience Lab</span>
+    </div>
+    <div class="lab-grid">
+      <div class="lab-box reveal">
+        <h3>企业数字体检</h3>
+        <div class="lab-sub">勾选已具备的能力，实时看看数字化走到哪一步</div>
+        <div class="check-list" id="checkList"></div>
+        <div class="check-result">
+          <div class="score-ring" id="scoreRing"><span id="scoreNum">0</span><small>分</small></div>
+          <div class="score-info"><b id="scoreLevel">等待体检</b><span id="scoreTip">勾选上方项目，马上生成结果</span></div>
+        </div>
+      </div>
+      <div class="lab-box reveal delay-1">
+        <h3>数字化方案配置器</h3>
+        <div class="lab-sub">选规模与诉求，生成一份适合你的落地方案</div>
+        <div class="cfg-label">企业规模</div>
+        <div class="cfg-btns" id="scaleBtns"></div>
+        <div class="cfg-label">核心诉求</div>
+        <div class="cfg-btns" id="needBtns"></div>
+        <div class="cfg-result" id="cfgResult">请先选择规模与核心诉求</div>
+      </div>
+      <div class="lab-box reveal delay-2">
+        <h3>数据流转沙盘</h3>
+        <div class="lab-sub">点启动，看一份数据如何从采集走到决策</div>
+        <div class="flow-sand">
+          <div class="flow-track"></div>
+          <div class="flow-node" data-i="0"><i>01</i><b>采集</b></div>
+          <div class="flow-node" data-i="1"><i>02</i><b>治理</b></div>
+          <div class="flow-node" data-i="2"><i>03</i><b>分析</b></div>
+          <div class="flow-node" data-i="3"><i>04</i><b>决策</b></div>
+        </div>
+        <div class="flow-meter"><div class="flow-meter-bar" id="flowBar"></div></div>
+        <button class="mini-btn flow-run" onclick="runFlow()">▶ 启动数据引擎</button>
+        <div class="flow-log" id="flowLog">引擎待机中 · 点击启动</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="consult">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">贰 · CONSULTATION</div>
+      <h2>预约数字化咨询</h2>
+      <p>留下你的需求，顾问将在 1 个工作日内与你联系</p>
+      <span class="en">Book a Consultation</span>
+    </div>
+    <div class="consult-wrap">
+      <form class="consult-form reveal" id="consultForm" novalidate>
+        <h3>告诉我们你的转型需求</h3>
+        <div class="tip">带 <em style="color:#d98b3c;font-style:normal">*</em> 为必填项 · 信息仅用于本次咨询联系</div>
+        <div class="form-row">
+          <div class="field"><label>您的称呼 *</label><input type="text" id="cfName" placeholder="例如：张先生 / 李女士"></div>
+          <div class="field"><label>手机号码 *</label><input type="tel" id="cfPhone" maxlength="11" placeholder="11 位手机号码"></div>
+        </div>
+        <div class="field"><label>公司名称</label><input type="text" id="cfCompany" placeholder="选填，例如：某某科技有限公司"></div>
+        <div class="field"><label>企业规模（单选）*</label>
+          <div class="opt-group">
+            <label><input type="radio" name="cfScale" value="初创团队"><span>初创团队</span></label>
+            <label><input type="radio" name="cfScale" value="成长企业"><span>成长企业</span></label>
+            <label><input type="radio" name="cfScale" value="集团企业"><span>集团企业</span></label>
+          </div>
+        </div>
+        <div class="field"><label>感兴趣的业务方向（可多选）*</label>
+          <div class="opt-group">
+            <label><input type="checkbox" name="cfNeed" value="云底座建设"><span>云底座建设</span></label>
+            <label><input type="checkbox" name="cfNeed" value="智能产线升级"><span>智能产线升级</span></label>
+            <label><input type="checkbox" name="cfNeed" value="数据体系建设"><span>数据体系建设</span></label>
+            <label><input type="checkbox" name="cfNeed" value="数字孪生应用"><span>数字孪生应用</span></label>
+            <label><input type="checkbox" name="cfNeed" value="网络安全"><span>网络安全</span></label>
+            <label><input type="checkbox" name="cfNeed" value="低代码平台"><span>低代码平台</span></label>
+          </div>
+        </div>
+        <div class="field"><label>需求描述</label><textarea id="cfNote" placeholder="简单描述企业目前的痛点或希望达成的目标……"></textarea></div>
+        <button type="submit" class="submit-btn">提交预约 · 获取方案</button>
+        <div class="form-msg" id="consultMsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- 知识站 -->
+<section id="knowledge">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">叁 · KNOWLEDGE STATION</div>
+      <h2>数字知识站</h2>
+      <p>写下你的数字化志向 · 再测测你对企业数字化了解多少</p>
+      <span class="en">Knowledge Station</span>
+    </div>
+    <div class="form-wrap">
+      <form class="wish-form reveal" id="wishForm">
+        <h3>写下我的数字志向</h3>
+        <div class="tip">内容只保存在当前页面 · 但理想可以从今天启航</div>
+        <div class="field"><label>你的称呼</label><input type="text" id="wishName" placeholder="怎么称呼你？"></div>
+        <div class="field"><label>电子邮箱</label><input type="email" id="wishEmail" placeholder="name@example.com"></div>
+        <div class="field"><label>我最感兴趣的数字领域</label>
+          <select id="wishColor"><option>云计算与平台</option><option>智能制造</option><option>数据智能</option><option>数字孪生</option><option>网络安全</option></select>
+        </div>
+        <div class="field"><label>想对未来的自己说</label><textarea id="wishText" placeholder="写下你的数字化理想……"></textarea></div>
+        <button type="submit" class="submit-btn">写下我的数字志向</button>
+        <div class="form-msg" id="wishMsg"></div>
+        <div class="wish-list" id="wishList"></div>
+      </form>
+      <form class="quiz-form reveal delay-1" id="quizForm">
+        <h3>企业数字化小测</h3>
+        <div class="tip">4 道题，测测你的数字化认知指数</div>
+        <div class="quiz-q"><p>1 · 企业数字化转型的核心目标是？</p>
+          <label><input type="radio" name="q1" value="0"> 只采购更多硬件设备</label>
+          <label><input type="radio" name="q1" value="1"> 用数据与技术驱动业务降本增效与创新</label>
+          <label><input type="radio" name="q1" value="2"> 完全取代所有人工岗位</label>
+        </div>
+        <div class="quiz-q"><p>2 · 下面哪项属于智能制造的典型应用？</p>
+          <label><input type="radio" name="q2" value="0"> 手工记录生产台账</label>
+          <label><input type="radio" name="q2" value="1"> 数字孪生车间与自动化产线协同</label>
+          <label><input type="radio" name="q2" value="2"> 纸质文件逐级审批</label>
+        </div>
+        <div class="quiz-q"><p>3 · 云计算最主要的价值是？</p>
+          <label><input type="radio" name="q3" value="0"> 让电脑外观更好看</label>
+          <label><input type="radio" name="q3" value="1"> 按需获取弹性算力与IT资源</label>
+          <label><input type="radio" name="q3" value="2"> 增加本地硬盘容量</label>
+        </div>
+        <div class="quiz-q"><p>4 · 数据智能通常依赖哪三要素？</p>
+          <label><input type="radio" name="q4" value="0"> 数据、算法与算力</label>
+          <label><input type="radio" name="q4" value="1"> 纸张、铅笔与尺子</label>
+          <label><input type="radio" name="q4" value="2"> 会议、报表与邮件</label>
+        </div>
+        <button type="submit" class="submit-btn">看看我的数字指数</button>
+        <div class="quiz-score" id="quizScore"></div>
+      </form>
+    </div>
+    <div class="wiki-panel reveal" id="wikiPanel"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="f-brand">
+        <b>数智科技</b>
+        <p>数字企业信息化 · 科创企业数字创新门户。围绕云计算、智能制造、数据智能与数字孪生，为企业提供从咨询规划到落地实施的一体化解决方案。</p>
+      </div>
+      <div class="f-col">
+        <h5>站点导航</h5>
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我们</a>
+        <a href="trends.html">行业趋势</a>
+        <a href="solutions.html">解决方案</a>
+        <a href="innovation.html">创新实力</a>
+        <a href="interaction.html">互动中心</a>
+        <a href="media.html">影音中心</a>
+      </div>
+      <div class="f-col">
+        <h5>核心业务</h5>
+        <a href="solutions.html#biz0">云底座建设</a>
+        <a href="solutions.html#biz1">智能产线升级</a>
+        <a href="solutions.html#biz2">数据体系建设</a>
+        <a href="solutions.html#biz3">数字孪生应用</a>
+      </div>
+      <div class="f-col">
+        <h5>联系我们</h5>
+        <p>咨询热线：400-888-2026</p>
+        <p>邮箱：service@shuzhi-tech.cn</p>
+        <p>地址：杭州市滨江区数智创新中心</p>
+        <a href="interaction.html#consult">在线预约咨询 →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 数智科技 · 数字创新门户 ｜ 数字企业信息化 · 赋能企业数字化转型</p>
+      <div class="links"><a href="index.html">首页</a><a href="solutions.html">解决方案</a><a href="interaction.html#consult">预约咨询</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- 详情弹层 -->
+<div class="detail-overlay" id="detailOverlay">
+  <div class="detail-box" id="detailBox"></div>
+</div>
+
+<!-- AI 小助手 -->
+<div class="ai-dock">
+  <div class="robot-hint" id="robotHint">问我 ✦</div>
+  <button class="ai-fab" id="aiFab" onclick="toggleAI()" title="数智小助手 · 点我互动"><span id="fabRobot"></span></button>
+</div>
+<div class="ai-panel" id="aiPanel">
+  <div class="ai-head">
+    <div class="ai-avatar" id="aiAvatar"></div>
+    <div><b>数智小助手 · 在线</b><small>可跳转 / 开详情 / 放音乐 / 做体检</small></div>
+    <button class="ai-dice" onclick="randomAsk()" title="随机问题">✦</button>
+    <button class="ai-close" onclick="toggleAI()">×</button>
+  </div>
+  <div class="ai-quick" id="aiQuick"></div>
+  <div class="ai-msgs" id="aiMsgs">
+    <div class="ai-msg bot"><b>数智小助手</b>你好！我不只是摆设哦～ 可以直接<b>带你看板块、打开详情页、播放音乐、启动数字体检</b>。点下面的按钮试试：<div class="ai-tags"><span onclick="sendQuick('带我看行业趋势')">带我看行业趋势</span><span onclick="sendQuick('打开云平台详情')">打开云平台详情</span><span onclick="sendQuick('做数字体检')">做数字体检</span><span onclick="sendQuick('播放音乐')">播放音乐</span></div></div>
+  </div>
+  <div class="ai-input">
+    <input type="text" id="aiInput" placeholder="输入你的问题…" onkeydown="if(event.key==='Enter')askAI()">
+    <button onclick="askAI()">发送</button>
+  </div>
+</div>
+<button class="to-top" id="toTop" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="js/app.js?v=20261216c"></script>
+</body>
+</html>
